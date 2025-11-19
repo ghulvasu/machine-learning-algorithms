@@ -1,0 +1,36 @@
+#### Steps of What This Code Does
+
+##Training (fit)
+
+1) Take input X (features) and y (labels)
+
+2) Identify the unique classes
+
+3) For each class:
+    Select rows belonging to that class
+    Compute feature-wise mean
+    Compute feature-wise variance
+    Compute prior probability
+
+4) Store these values
+
+#### Prediction (predict)
+
+1) For every test sample:
+
+2) For each class:
+    Calculate log(prior)
+    Calculate log(pdf(feature | class))
+    Calculate posterior = prior + likelihood
+
+3) Choose the class with the highest posterior
+
+#### Testing
+
+1) Split dataset into train/test
+
+2) Train NaiveBayes model
+
+3) Predict for test data
+
+4) Calculate accuracy
